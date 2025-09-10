@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>احجز فيلتك الآن - مدينة زايد | بلووم العقارية</title>
+  <meta name="description" content="احجز فيلتك الفاخرة في مدينة زايد مع بلووم العقارية. تصميمات عصرية، تشطيبات راقية، وخطط سداد مرنة.">
+  <meta name="robots" content="index, follow">
+  <style>
+    body {
+      font-family: 'Tahoma', sans-serif;
+      background-color: #f7f7f7;
+      margin: 0;
+      padding: 0;
+      direction: rtl;
+    }
+
+    .container {
+      max-width: 600px;
+      margin: 40px auto;
+      background-color: #fff;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 2px 12px rgba(0, 0, 0, 0.1);
+      text-align: right;
+    }
+
+    h1 {
+      color: #006c72;
+      font-size: 26px;
+      margin-bottom: 20px;
+    }
+
+    p {
+      font-size: 18px;
+      line-height: 1.7;
+      margin-bottom: 20px;
+    }
+
+    .cta {
+      background-color: #25D366;
+      color: #fff;
+      text-align: center;
+      display: block;
+      padding: 14px;
+      text-decoration: none;
+      font-size: 18px;
+      border-radius: 6px;
+      margin-top: 20px;
+    }
+
+    .cta:hover {
+      background-color: #1ebe5d;
+    }
+
+    .contact-box {
+      background-color: #f0f0f0;
+      padding: 15px;
+      border-radius: 6px;
+      margin-top: 30px;
+    }
+
+    .contact-box p {
+      margin: 8px 0;
+      font-size: 16px;
+    }
+
+    @media (max-width: 600px) {
+      .container {
+        margin: 20px;
+        padding: 20px;
+      }
+      h1 {
+        font-size: 22px;
+      }
+      p {
+        font-size: 16px;
+      }
+      .cta {
+        font-size: 16px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h1>امتلك فيلا أحلامك الآن في مشروع مدينة زايد</h1>
+    <p>فرصتك لامتلاك فيلا فاخرة في قلب مدينة زايد مع بلووم العقارية. تصميمات عصرية، تشطيبات ممتازة، وأسعار تنافسية مع خطط سداد ميسرة.</p>
+
+    <p>موقع استراتيجي في مجتمع متكامل الخدمات، يوفر لك ولعائلتك الخصوصية والراحة التي تستحقها.</p>
+
+    <a href="https://wa.me/971559699239" class="cta" target="_blank">📱 احجز الآن عبر واتساب</a>
+
+    <div class="contact-box">
+      <p><strong>للتواصل المباشر:</strong></p>
+      <p>📞 الهاتف: <a href="tel:00971559699239">00971559699239</a></p>
+      <p>📧 البريد الإلكتروني: <a href="mailto:mohd.irsheid@wealthfinder.ae">mohd.irsheid@wealthfinder.ae</a></p>
+    </div>
+  </div>
+
+</body>
+</html>
